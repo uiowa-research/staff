@@ -2,8 +2,8 @@
 
 | Name | Title |
 | ---  | ---   |
-| [Lance Bolton]()    |   Director of Research Services  |
-| [Melissa Lawrence]() |  Associate Director of Research Services |
+| [Lance Bolton](Lance_Bolton/index.md)    |   Director of Research Services  |
+| [Melissa Lawrence](Melissa_Lawrence/index.md) |  Associate Director of Research Services |
 
 
 * [Adam Harding]() - Research Technology Support
